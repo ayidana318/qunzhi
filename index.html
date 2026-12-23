@@ -2036,7 +2036,7 @@ function importBox(){
  popup('接入群聊',`<p class="hint">只使用已获授权、已脱敏的记录。接入后，运营人员核对再决定是否回复。</p>
  <section class="importcard">
   <div class="phead"><h3>自动读取</h3>${tag('企业微信 · 会话存档','mint')}</div>
-  <p class="hint">个人微信群没有官方读取群聊的接口，Agent 也不能绕过权限。要自动同步，需由管理员授权企业微信「会话存档」；当前版本已预留自动接入入口，下面用模拟回调验证这条整理链路，不读取你的微信，也不自动发消息。</p>
+  <p class="hint">个人微信群没有官方读取群聊的接口，Agent 也不能绕过权限。要自动同步，需由管理员授权企业微信「会话存档」；本版本用模拟回调验证接入后的整理链路，不读取你的微信，也不自动发消息。</p>
   <div class="actions">${B('autoSync','播放自动同步示例','primary','spark')}</div>
  </section>
  <section class="importcard">
