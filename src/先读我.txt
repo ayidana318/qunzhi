@@ -2,8 +2,7 @@
 
 一、直接体验
 
-公网：https://cdn.jsdelivr.net/gh/ayidana318/qunzhi@main/index.html
-备用：https://ayidana318.github.io/qunzhi/
+公网：https://ayidana318.github.io/qunzhi/
 本机：双击 dist 文件夹里的 index.html；或运行 node build.cjs qunzhi-guardian.html。
 
 不需要注册、安装依赖或购买 AI 服务。点右上角「体验指南」开始，用「重置」恢复 12 位虚拟学员。

@@ -2,8 +2,7 @@
 
 > 给学习群运营人员的四个助手：答疑、督学、关怀、日报。
 
-**手机 / 微信直接打开**：<https://cdn.jsdelivr.net/gh/ayidana318/qunzhi@main/index.html>  
-**备用入口**：<https://ayidana318.github.io/qunzhi/>  
+**手机 / 微信直接打开**：<https://ayidana318.github.io/qunzhi/>  
 **源码**：<https://github.com/ayidana318/qunzhi>
 
 树成林 AI 营线上黑客松 · 赛道六「社群运营小组」。
