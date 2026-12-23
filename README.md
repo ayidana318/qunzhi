@@ -5,6 +5,8 @@
 **手机 / 微信直接打开**：<https://ayidana318.github.io/qunzhi/>  
 **源码**：<https://github.com/ayidana318/qunzhi>
 
+<p align="center"><img src="docs/qr.png" width="220" alt="微信扫码打开群智管家"></p>
+
 树成林 AI 营线上黑客松 · 赛道六「社群运营小组」。
 
 ## 它解决什么问题
