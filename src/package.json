@@ -1,0 +1,15 @@
+{
+  "name": "qunzhi-guardian",
+  "version": "1.1.0",
+  "private": true,
+  "description": "群智管家：学习群四个运营助手",
+  "scripts": {
+    "test": "node test.cjs",
+    "smoke": "node smoke.cjs",
+    "build": "node build.cjs qunzhi-guardian.html",
+    "start": "node server.cjs"
+  },
+  "engines": {
+    "node": ">=24"
+  }
+}
